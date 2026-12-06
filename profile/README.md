@@ -42,10 +42,7 @@ The token for Nodal. 2% tax on buys and sells, and a 0.5% fee per action. Protoc
 Coming soon.
 
 ### [Roadmap](https://github.com/nodalsi/roadmap)
-**Now** · the site, the community, Trace shown as a concept<br>
-**At launch** · Nodal goes live on Robinhood Chain<br>
-**Right after launch** · Trace opens, then Nodal MCP, Nodal Guard and the signing page<br>
-**Later** · the agents one at a time, the Nodal app, more blocks and chains, the Open Agent Network
+01 nodaltrace.si · 02 the community · 03 Trace shown as a concept · 04 Nodal goes live on Robinhood Chain · 05 Trace opens · 06 Nodal MCP · 07 Nodal Guard · 08 the signing page · 09 more building blocks · 10 more chains · 11 the Nodal app · 12 the Open Agent Network · 13 the agents, one at a time
 
 ### Where Nodal stands
 
