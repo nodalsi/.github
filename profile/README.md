@@ -42,7 +42,7 @@ The token for Nodal. 2% tax on buys and sells, and a 0.5% fee per action. Protoc
 Coming soon.
 
 ### [Roadmap](https://github.com/nodalsi/roadmap)
-01 Website & community · 02 Trace Agent concept · 03 Trace Agent · 04 Nodal MCP · 05 Nodal Guard · 06 Atlas Agent · 07 Hedge Agent · 08 Depth Agent · 09 Nexus Agent · 10 Forge Agent · 11 Nodal Vault · 12 Nodal app · 13 Open Agent Network
+01 Website & community · 02 Trace Agent concept · 03 Trace Agent · 04 Nodal MCP · 05 Nodal Guard · 06 Nodal Vault · 07 Atlas Agent · 08 Hedge Agent · 09 Depth Agent · 10 Nexus Agent · 11 Forge Agent · 12 Nodal app · 13 Open Agent Network
 
 ### Where Nodal stands
 
