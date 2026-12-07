@@ -12,9 +12,9 @@
 What you ask becomes steps, simulated first, and you sign every step in your own wallet. *In development, opens after launch.*
 
 ### [The Nodal agents](https://github.com/nodalsi/agents)
-Five more agents join Trace on Nodal MCP, each an expert in its part. Nothing moves without you. *Planned.*
+Five more agents join Trace Agent on Nodal MCP, each an expert in its part. Nothing moves without you. *Planned.*
 
-- **Atlas** reads the market and hands opportunities to Trace.
+- **Atlas** reads the market and hands opportunities to Trace Agent.
 - **Hedge** prepares hedges that protect positions.
 - **Depth** manages liquidity across 59 trading venues.
 - **Nexus** conducts the whole team from one command.
@@ -42,7 +42,7 @@ The token for Nodal. 2% tax on buys and sells, and a 0.5% fee per action. Protoc
 Coming soon.
 
 ### [Roadmap](https://github.com/nodalsi/roadmap)
-01 nodaltrace.si · 02 the community · 03 Trace shown as a concept · 04 Nodal goes live on Robinhood Chain · 05 Trace opens · 06 Nodal MCP · 07 Nodal Guard · 08 the signing page · 09 more building blocks · 10 more chains · 11 the Nodal app · 12 the Open Agent Network · 13 the agents, one at a time
+01 Website & community · 02 Trace Agent concept · 03 Trace Agent · 04 Nodal MCP · 05 Nodal Guard · 06 Atlas Agent · 07 Hedge Agent · 08 Depth Agent · 09 Nexus Agent · 10 Forge Agent · 11 Nodal app · 12 Open Agent Network
 
 ### Where Nodal stands
 
