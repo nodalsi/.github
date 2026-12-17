@@ -34,7 +34,7 @@ Nodal builds it so you do not need to know how. Every step is simulated and chec
 The connection Nodal's agents build on. One connection to **102 projects and 888 tools**: 59 trading venues, 7 lending markets and 19 vault and reward protocols. Every action is a preview you sign. *Live.* [Connect in one minute](https://github.com/nodalsi/mcp#connect-in-one-minute): one address, no account, no key.
 
 ### [Nodal Guard](https://github.com/nodalsi/guard)
-Guard checks every step and stops unlimited approvals, approvals to plain wallets and more leaving than declared. *Live*, in Trace and on the signing page.
+Guard checks each step for known bad patterns, such as unlimited approvals, approvals to plain wallets and more leaving than declared. It checks patterns, not intent. *Live*, in Trace and on the signing page.
 
 ### Private transactions
 Private transactions are planned for Nodal, in the app too. *Coming soon.*
@@ -65,6 +65,7 @@ Trace Agent is live at [nodaltrace.si](https://nodaltrace.si/trace/app/). Nodal 
 - Protocols Trace connects can fail or be exploited.
 - A simulation shows one moment; prices can move before you sign.
 - Guard blocks known bad patterns, not every possible one.
+- When you send, check the recipient address yourself. Guard cannot know who you meant to pay.
 
 </details>
 
