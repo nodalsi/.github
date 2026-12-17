@@ -31,7 +31,7 @@ Nodal builds it so you do not need to know how. Every step is simulated and chec
 **3. Open Agent Network** *Planned.* Anyone can build agents on Nodal MCP.
 
 ### [Nodal MCP](https://github.com/nodalsi/mcp)
-The connection Nodal's agents build on. One connection to **102 projects and 888 tools**: 59 trading venues, 7 lending markets and 19 vault and reward protocols. Every action is a preview you sign. *Coming soon, locked.*
+The connection Nodal's agents build on. One connection to **102 projects and 888 tools**: 59 trading venues, 7 lending markets and 19 vault and reward protocols. Every action is a preview you sign. *Live.* [Connect in one minute](https://github.com/nodalsi/mcp#connect-in-one-minute): one address, no account, no key.
 
 ### [Nodal Guard](https://github.com/nodalsi/guard)
 Guard checks every step and stops unlimited approvals, approvals to plain wallets and more leaving than declared. *Live*, in Trace and on the signing page.
@@ -55,9 +55,9 @@ The token for Nodal. 2% tax on buys and sells, and a machine fee of 0.25% per ac
 
 | Live | Coming soon | Planned |
 |---|---|---|
-| nodaltrace.si<br>Community<br>Trace Agent<br>Nodal Guard<br>Signing page<br>Trace Assist (free model, 10 free messages) | Nodal MCP | More models and credits<br>System builder<br>Private transactions<br>Post-quantum vault<br>The agents<br>Nodal Vault<br>$NODAL<br>The Nodal app<br>Open Agent Network |
+| nodaltrace.si<br>Community<br>Trace Agent<br>Nodal Guard<br>Signing page<br>Trace Assist (free model, 10 free messages)<br>Nodal MCP | – | More models and credits<br>System builder<br>Private transactions<br>Post-quantum vault<br>The agents<br>Nodal Vault<br>$NODAL<br>The Nodal app<br>Open Agent Network |
 
-Trace Agent is live at [nodaltrace.si](https://nodaltrace.si/trace/app/). Nodal MCP is not open yet. No contracts are deployed. Nothing is audited.
+Trace Agent is live at [nodaltrace.si](https://nodaltrace.si/trace/app/). Nodal MCP is open to the model you already use. No contracts are deployed. Nothing is audited.
 
 <details>
 <summary>Known risks</summary>
