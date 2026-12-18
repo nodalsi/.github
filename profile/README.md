@@ -31,7 +31,7 @@ Nodal builds it so you do not need to know how. Every step is simulated and chec
 **3. Open Agent Network** *Planned.* Anyone can build agents on Nodal MCP.
 
 ### [Nodal MCP](https://github.com/nodalsi/mcp)
-The connection Nodal's agents build on. One connection to **102 projects and 888 tools**: 59 trading venues, 7 lending markets and 19 vault and reward protocols. Every action is a preview you sign. *Live.* [Connect in one minute](https://github.com/nodalsi/mcp#connect-in-one-minute): one address, no account, no key.
+The connection Nodal's agents build on. One connection to **102 projects and 898 tools**: 59 trading venues, 7 lending markets and 19 vault and reward protocols. Every action is a preview you sign. *Live.* [Connect in one minute](https://github.com/nodalsi/mcp#connect-in-one-minute): one address, no account, no key.
 
 ### [Nodal Guard](https://github.com/nodalsi/guard)
 Guard checks each step for known bad patterns, such as unlimited approvals, approvals to plain wallets and more leaving than declared. It checks patterns, not intent. *Live*, in Trace and on the signing page.
